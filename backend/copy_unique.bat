@@ -1,0 +1,13 @@
+@echo off
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\bamboo_lamp_1775105751185.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\bamboo_lamp.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\terracotta_pots_1775105770129.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\terracotta_pots.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\saffron_1775105786507.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\saffron.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\neem_soap_1775105805858.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\neem_soap.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\copper_bottle_1775105822464.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\copper_bottle.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\warli_painting_1775105838353.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\warli_painting.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\coconut_oil_1775105857063.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\coconut_oil.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\wooden_coasters_1775105878048.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\wooden_coasters.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\pashmina_scarf_1775105897982.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\pashmina_scarf.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\mango_pickle_1775105914717.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\mango_pickle.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\hair_oil_1775105931923.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\hair_oil.png"
+copy "C:\Users\ritik\.gemini\antigravity\brain\3cb26d2b-e866-4fc3-afda-5ba790c14318\ceramic_plates_1775105949217.png" "c:\Users\ritik\OneDrive\Documents\New folder\frontend\public\images\ceramic_plates.png"
